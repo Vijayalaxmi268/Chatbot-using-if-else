@@ -1,0 +1,13 @@
+🤖 Hello! I’m ChatBot. Type 'bye' anytime to exit.
+
+You: hello
+ChatBot: Hello there! How can I help you today?
+
+You: what is your name
+ChatBot: I’m ChatBot — your virtual assistant!
+
+You: time
+ChatBot: The current time is 03:55 PM
+
+You: bye
+ChatBot: Goodbye! Have a great day! 👋
